@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Portfolio 2 - Ignacio Cena</title>
+<link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+<header class="header">
+  <h1 class="logo">Ignacio Cena</h1>
+  <nav>
+    <a href="#services">Servicios</a>
+    <a href="#work">Trabajos</a>
+    <a href="#contact">Contacto</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Desarrollador Web Profesional</h2>
+  <p>Diseños premium, modernos y optimizados para ventas.</p>
+</section>
+
+<section id="services" class="services">
+  <h2>Servicios</h2>
+  <div class="grid">
+    <div class="card"><h3>Web Comercial</h3><p>Sitios rápidos y elegantes para negocios.</p></div>
+    <div class="card"><h3>Landing Page</h3><p>Alta conversión, ideal para campañas.</p></div>
+    <div class="card"><h3>Portfolio Profesional</h3><p>Diseños premium con estética moderna.</p></div>
+  </div>
+</section>
+
+<section id="work" class="work">
+  <h2>Trabajos</h2>
+  <div class="grid">
+    <div class="card"><h3>Restobar Landing</h3><p>Diseño cálido, visual y atractivo.</p></div>
+    <div class="card"><h3>Portfolio Minimal</h3><p>Moderno, limpio y responsive.</p></div>
+    <div class="card"><h3>Consultora Web</h3><p>Imagen corporativa sólida.</p></div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contacto</h2>
+  <p>Completá el siguiente formulario y me comunicaré con vos lo antes posible:</p>
+
+  <form class="contact-form" action="#" method="POST">
+    <div class="form-group">
+      <label for="name">Nombre</label>
+      <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+    </div>
+
+    <div class="form-group">
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" placeholder="tuemail@gmail.com" required>
+    </div>
+
+    <div class="form-group">
+      <label for="phone">Teléfono</label>
+      <input type="tel" id="phone" name="phone" placeholder="Tu número" required>
+    </div>
+
+    <div class="form-group">
+      <label for="message">Consulta</label>
+      <textarea id="message" name="message" placeholder="Escribí tu mensaje..." required></textarea>
+    </div>
+
+    <button type="submit" class="btn-submit">Enviar Consulta</button>
+  </form>
+</section>
+
+<footer>
+  <p>© 2025 Ignacio Cena</p>
+</footer>
+
+<script src="scripts/main.js"></script>
+</body>
+</html>
